@@ -21,10 +21,10 @@ def filter_returns (df, columns  = ["water", "NumberOfReturns", "intensity_norm"
     return df[columns]
 
 #   hard coded file path for csv location 
-fn_7759_train = r"lidar_export_as_csv_filepath.csv" 
-fn_7859_train = r"lidar_export_as_csv_filepath.csv" 
-fn_8157_train = r"lidar_export_as_csv_filepath.csv"  
-fn_8158_train = r"lidar_export_as_csv_filepath.csv" 
+fn_7759_train = r"lidar_export_as_csv_filepath_7759.csv" 
+fn_7859_train = r"lidar_export_as_csv_filepath_7859.csv" 
+fn_8157_train = r"lidar_export_as_csv_filepath_8157.csv"  
+fn_8158_train = r"lidar_export_as_csv_filepath_8158.csv" 
 
 #   read in csv as a dataframe def
 df_7759_train = filter_returns(pd.read_csv(fn_7759_train, low_memory = False))
